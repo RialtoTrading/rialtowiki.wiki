@@ -4,7 +4,12 @@
 3. [Explanation about the new Invest Now URL](https://github.com/RialtoTrading/rialtowiki/wiki/How-to-Implement-the-Invest-Now-Modal-in-WordPress#3-explanation-about-the-new-invest-now-url)
 
 ## Important
-This documentation is using the `server` and the `access token` of the STAGING environment.
+This document is using the `server` and the `access token` of the STAGING environment as example.
+
++ The prerequisites to implement the Invest Now modal into the new client's WordPress web site:
+
+1. We should have the company ID for that client into the database.
+2. We should have an Access Token to access API's resources for that client.
 
 ## 1. Steps to add the Invest Now Modal with Elementor
 
