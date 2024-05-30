@@ -1,7 +1,7 @@
 ## Content
 1. [Steps to add the Invest Now Modal with Elementor](#content1)
 2. [Access to Rialto Demo WordPress Admin Panel](#content2)
-3. [Explanation about the new Invest Now URL](#content3)
+3. [Explanation about the new Invest Now URL](https://github.com/RialtoTrading/rialtowiki/wiki/How-to-Implement-the-Invest-Now-Modal-in-WordPress#3-explanation-about-the-new-invest-now-url)
 
 ## Important
 This documentation is using the `server` and the `access token` of the STAGING environment.
