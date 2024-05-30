@@ -1,0 +1,166 @@
+## Content
+1. [Steps to add the Invest Now Modal with Elementor](#Steps to add the Invest Now Modal with Elementor)
+2. [Access to Rialto Demo WordPress Admin Panel](#Access to Rialto Demo WordPress Admin Panel)
+3. [Explanation about the new Invest Now URL](#Explanation about the new Invest Now URL)
+
+## Important
+The `server` and `access token` that we are using for this documentation is STAGING environment
+
+## Steps to add the Invest Now Modal with Elementor
+
+In order to add a button and the invest now nodal, we need to follow the next steps: 
+1. Find the correct section where we will add the button, the recommendation is a common section like a header or footer
+2. Edit the page and add the Invest now button, this button needs to have an specific css class, so we need to add the class in the button creation process.
+3. Add a new section in the page, and inside there copy the snippets followed snippets: Styles, HTML and Scripts.
+The next images are illustrative for the process
+
+![add-button](https://user-images.githubusercontent.com/87658379/222172253-43031afb-2ecd-4cc9-a5dc-db53d7c469a1.jpg)
+
+![add-snippet](https://user-images.githubusercontent.com/87658379/222172277-b49a63af-51b4-4d99-9775-19c5150f924e.jpg)
+
+### Snippet
+
+```html
+<style>
+html { overflow: scroll; overflow-x: hidden; }
+::-webkit-scrollbar { width: 0; background: transparent; }
+.invest-modal {
+  display: none; 
+  position: fixed; 
+  z-index: 999; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%; 
+  overflow: auto; 
+
+  background-color: rgb(0,0,0); 
+  background-color: rgba(0,0,0,0.4); 
+}
+
+.invest-modal-content {
+  background-color: #fefefe;
+  margin: 0 auto; 
+  padding: 0;
+  border: 1px solid #888;
+  width: 75%;
+  height: 85%;
+  margin-top: 6%;
+  overflow-y: auto;
+  zoom: 85%;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  height: 35px;
+}
+.close:hover,
+.close:focus { color: black; text-decoration: none; cursor: pointer; }
+.p-m-5 { margin: 0!important; }
+.card { overflow-x: hidden !important; }
+</style>
+
+<div id="invest-modal"  class="invest-modal">
+  <div class="invest-modal-content">
+    <div class="close">&times;</div>
+    <iframe scrolling="auto"  style="margin: 0 !important; padding: 0; border: none; overflow-x:hidden; overflow-y: auto;" id="invest" allow="camera;fullscreen;accelerometer;gyroscope;magnetometer" allowfullscreen  width="99%" height="93%"
+    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${investURL}${encodeURIComponent(window.location.href)}`
+    >
+    </iframe>
+  </div>
+</div>
+<script>
+  function fn () {
+    var page = document.getElementById("page");
+    var iframe = document.getElementById("invest");
+    var modal = document.getElementById("invest-modal");
+    var btn = document.getElementsByClassName("investBtn")[0];
+    var span = document.getElementsByClassName("close")[0];
+    var confirmationMessage = "Are you sure you want to close the Invest Now popup?"
+    
+    btn.onclick = function() {
+    var scrHeight = window.innerHeight;
+    var scrWidth = window.innerWidth;
+    var isMobile = scrWidth <= 767;
+    var investURL = "https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${encodeURIComponent(window.location.href)}`;
+    
+    if (isMobile) {
+        window.location.href = investURL;
+      
+       return false;
+    }
+    iframe.src= investURL;
+   
+    window.setTimeout(function(){
+        modal.style.display = "block";
+        
+        }, 70);
+        
+    }
+    
+    page.onclick = function(event) {
+        if(modal.style.display == "block") {
+            event.stopPropagation();
+            return;
+        }
+        
+    }
+    span.onclick = function(event) {
+      var confirmation = confirm(confirmationMessage);
+      if(confirmation) {
+          iframe.src = null;
+          modal.style.display = "none";
+      } else {
+          return;
+      }
+    }
+    window.onclick = function() {
+      if (event.target == modal) {
+        iframe.src = null;
+        modal.style.display = "none";
+      }
+    }
+}
+window.addEventListener("DOMContentLoaded", fn); 
+</script>
+```
+
+## Access to Rialto Demo WordPress Admin Panel
+
+If you want to see a real example about invest now implementation visit: https://demorialtodigitaluat.com/
+
+If you want to check up the code following the next steps:
+
+1. Go to the WP Admin: https://demorialtodigitaluat.com/wp-admin/
+2. Enter user/password: aduarte@majorkeytech.com | $newUatWP2023
+3. Go to Pages section and Sample Page select the Edit with Elementor option.
+4. Select element </> and edit html and you can see the Styles, HTML and JS code on sidebar panel.
+
+
+![image](https://github.com/RialtoTrading/primary-trading-ui/assets/1919217/670a4af8-b360-456d-b086-68b155480f05)
+
+## 3. Explanation about the new Invest Now URL
+
++ You can see into the source code the URL of the Invest now application like this:
+
+```js
+<iframe scrolling="auto"  style="margin: 0 !important; padding: 0; border: none; overflow-x:hidden; overflow-y: auto;" id="invest" allow="camera;fullscreen;accelerometer;gyroscope;magnetometer" allowfullscreen  width="99%" height="93%"
+    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${investURL}${encodeURIComponent(window.location.href)}`>
+</iframe>
+```
+
++ The path of the Invest Now application URL for WordPress is as follows:  
+
+```
+[primary-server-env-duplo]/auth-investnow/[:companyId]/[:token]/[:wordpressURL]
+```
+1. `[primary-server-env-duplo]/auth-investnow/`: here goes the server web app URL. This url is provided by the DevOps responsible for production deployments.
+
+2. `companyId`: here goes ID related to the company, this ID is provided by the DBA of the Rialto.
+
+3. `token`: here goes the access token that allow access to resources of API. This value is provided by the developer responsible for the security of the API.
+
+4. `wordpressURL`: here goes the url of WP website, this value is useful in mobile perspective. If you put this js code `${encodeURIComponent(window.location.href)}` always get the browser location url.
