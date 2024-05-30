@@ -6,7 +6,7 @@
 ## Important
 This documentation is using the `server` and the `access token` of the STAGING environment.
 
-## <p><a href="#content1">1. Steps to add the Invest Now Modal with Elementor</a></p>
+## 1. Steps to add the Invest Now Modal with Elementor
 
 In order to add a button and the invest now nodal, we need to follow the next steps: 
 + Find the correct section where we will add the button, the recommendation is a common section like a header or footer
@@ -128,7 +128,7 @@ window.addEventListener("DOMContentLoaded", fn);
 </script>
 ```
 
-## <p><a href="#content2">2. Access to Rialto Demo WordPress Admin Panel</a></p>
+## 2. Access to Rialto Demo WordPress Admin Panel
 
 If you want to see a real example about invest now implementation visit: https://demorialtodigitaluat.com/
 
@@ -142,7 +142,7 @@ If you want to check up the code following the next steps:
 
 ![image](https://github.com/RialtoTrading/primary-trading-ui/assets/1919217/670a4af8-b360-456d-b086-68b155480f05)
 
-## <p><a href="#content3">3. Explanation about the new Invest Now URL</a></p>
+## 3. Explanation about the new Invest Now URL
 
 + You can see into the source code the URL of the Invest now application like this:
 
