@@ -135,7 +135,7 @@ If you want to see a real example about invest now implementation visit: https:/
 If you want to check up the code following the next steps:
 
 1. Go to the WP Admin: https://demorialtodigitaluat.com/wp-admin/
-2. Enter user/password: aduarte@majorkeytech.com | $newUatWP2023
+2. Enter user/password: if you want the credentials, just send me a message via email to ADuarte@kopiustech.com
 3. Go to Pages section and Sample Page select the Edit with Elementor option.
 4. Select element </> and edit html and you can see the Styles, HTML and JS code on sidebar panel.
 
