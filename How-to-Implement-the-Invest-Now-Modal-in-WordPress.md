@@ -149,23 +149,29 @@ If you want to check up the code following the next steps:
 
 ## 3. Explanation about the new Invest Now URL
 
-+ You can see into the source code the URL of the Invest now application like this:
++ The URI of the Invest now application into de code looks like this:
 
 ```js
-<iframe scrolling="auto"  style="margin: 0 !important; padding: 0; border: none; overflow-x:hidden; overflow-y: auto;" id="invest" allow="camera;fullscreen;accelerometer;gyroscope;magnetometer" allowfullscreen  width="99%" height="93%"
-    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${investURL}${encodeURIComponent(window.location.href)}`>
-</iframe>
+    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${investURL}${encodeURIComponent(window.location.href)}`
 ```
 
-+ The path of the Invest Now application URL for WordPress is as follows:  
++ The anatomy of the Invest Now application URL is as follows:  
 
 ```
-[primary-server-env-duplo]/auth-investnow/[:companyId]/[:token]/[:wordpressURL]
+[scheme]://[host]/[auth-path]/#/[:companyId]/[:token]/[:wordpressURL]
 ```
-+ `[primary-server-env-duplo]/auth-investnow/`: here goes the server web app URL. This url is provided by the DevOps responsible for production deployments.
 
-+ `companyId`: here goes ID related to the company, this ID is provided by the DBA of the Rialto.
+```
+https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/yJhbGciOiJIUz../https://demorialtodigitaluat.com/
+```
 
-+ `token`: here goes the access token that allow access to resources of API. This value is provided by the developer responsible for the security of the API.
++ `[host]`: here goes the primary UI server URL. This url is provided by the DevOps responsible for production deployments.
 
-+ `wordpressURL`: here goes the url of WP website, this value is useful in mobile perspective. If you put this js code `${encodeURIComponent(window.location.href)}` always get the browser location url.
++ `/auth-path`: This is a required route for the purpose of authentication via JSON Web Token.
+
++ `[:companyId]`: here goes ID related to the company, this ID is provided by the DBA of the Rialto.
+
++ `[:token]`: here goes the access token that allow access to resources of API. This value is provided by the developer responsible for the security of the API.
+
++ `[:wordpressURL]`: here goes the url of WP website, this value is useful in mobile perspective. If you put this js code `${encodeURIComponent(window.location.href)}` always get the browser location URL.
+
