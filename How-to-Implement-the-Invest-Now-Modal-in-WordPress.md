@@ -1,17 +1,17 @@
 ## Content
-1. [Steps to add the Invest Now Modal with Elementor](#Steps to add the Invest Now Modal with Elementor)
-2. [Access to Rialto Demo WordPress Admin Panel](#Access to Rialto Demo WordPress Admin Panel)
-3. [Explanation about the new Invest Now URL](#Explanation about the new Invest Now URL)
+1. [Steps to add the Invest Now Modal with Elementor](#content1)
+2. [Access to Rialto Demo WordPress Admin Panel](#content2)
+3. [Explanation about the new Invest Now URL](#content3)
 
 ## Important
-The `server` and `access token` that we are using for this documentation is STAGING environment
+This documentation is using the `server` and the `access token` of the STAGING environment.
 
-## Steps to add the Invest Now Modal with Elementor
+## <p><a href="#content1">1. Steps to add the Invest Now Modal with Elementor</a></p>
 
 In order to add a button and the invest now nodal, we need to follow the next steps: 
-1. Find the correct section where we will add the button, the recommendation is a common section like a header or footer
-2. Edit the page and add the Invest now button, this button needs to have an specific css class, so we need to add the class in the button creation process.
-3. Add a new section in the page, and inside there copy the snippets followed snippets: Styles, HTML and Scripts.
++ Find the correct section where we will add the button, the recommendation is a common section like a header or footer
++ Edit the page and add the Invest now button, this button needs to have an specific css class, so we need to add the class in the button creation process.
++ Add a new section in the page, and inside there copy the snippets followed snippets: Styles, HTML and Scripts.
 The next images are illustrative for the process
 
 ![add-button](https://user-images.githubusercontent.com/87658379/222172253-43031afb-2ecd-4cc9-a5dc-db53d7c469a1.jpg)
@@ -128,7 +128,7 @@ window.addEventListener("DOMContentLoaded", fn);
 </script>
 ```
 
-## Access to Rialto Demo WordPress Admin Panel
+## <p><a href="#content2">2. Access to Rialto Demo WordPress Admin Panel</a></p>
 
 If you want to see a real example about invest now implementation visit: https://demorialtodigitaluat.com/
 
@@ -142,7 +142,7 @@ If you want to check up the code following the next steps:
 
 ![image](https://github.com/RialtoTrading/primary-trading-ui/assets/1919217/670a4af8-b360-456d-b086-68b155480f05)
 
-## 3. Explanation about the new Invest Now URL
+## <p><a href="#content3">3. Explanation about the new Invest Now URL</a></p>
 
 + You can see into the source code the URL of the Invest now application like this:
 
@@ -157,10 +157,10 @@ If you want to check up the code following the next steps:
 ```
 [primary-server-env-duplo]/auth-investnow/[:companyId]/[:token]/[:wordpressURL]
 ```
-1. `[primary-server-env-duplo]/auth-investnow/`: here goes the server web app URL. This url is provided by the DevOps responsible for production deployments.
++ `[primary-server-env-duplo]/auth-investnow/`: here goes the server web app URL. This url is provided by the DevOps responsible for production deployments.
 
-2. `companyId`: here goes ID related to the company, this ID is provided by the DBA of the Rialto.
++ `companyId`: here goes ID related to the company, this ID is provided by the DBA of the Rialto.
 
-3. `token`: here goes the access token that allow access to resources of API. This value is provided by the developer responsible for the security of the API.
++ `token`: here goes the access token that allow access to resources of API. This value is provided by the developer responsible for the security of the API.
 
-4. `wordpressURL`: here goes the url of WP website, this value is useful in mobile perspective. If you put this js code `${encodeURIComponent(window.location.href)}` always get the browser location url.
++ `wordpressURL`: here goes the url of WP website, this value is useful in mobile perspective. If you put this js code `${encodeURIComponent(window.location.href)}` always get the browser location url.
