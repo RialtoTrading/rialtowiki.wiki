@@ -3,7 +3,7 @@
 2. [Access to Rialto Demo WordPress Admin Panel](https://github.com/RialtoTrading/rialtowiki/wiki/How-to-Implement-the-Invest-Now-Modal-in-WordPress#2-access-to-rialto-demo-wordpress-admin-panel)
 3. [Explanation about the new Invest Now URL](https://github.com/RialtoTrading/rialtowiki/wiki/How-to-Implement-the-Invest-Now-Modal-in-WordPress#3-explanation-about-the-new-invest-now-url)
 
-## Important
+## Important!
 This document is using the `server` and the `access token` of the STAGING environment as example.
 
 + The prerequisites to implement the Invest Now modal into the new client's WordPress web site:
