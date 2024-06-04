@@ -171,8 +171,7 @@ If you want to check up the code following the next steps:
 
 4. Select element </> HTML to edit html code and here you can see the Styles, HTML and JS code on sidebar panel.
 
-
-![image](https://github.com/RialtoTrading/primary-trading-ui/assets/1919217/670a4af8-b360-456d-b086-68b155480f05)
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/1f5ab8b5-d52a-4f45-9583-b271d352d3bc)
 
 ## 3. Explanation about the new Invest Now URL
 
