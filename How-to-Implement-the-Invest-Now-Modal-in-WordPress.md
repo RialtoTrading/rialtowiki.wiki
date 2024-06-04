@@ -153,16 +153,23 @@ window.addEventListener("DOMContentLoaded", fn);
 </script>
 ```
 
-## 2. Access to Rialto Demo WordPress Admin Panel
+## 2. Access to BIOTEC-C WordPress Admin Panel
 
-If you want to see a real example about invest now implementation visit: https://demorialtodigitaluat.com/
+If you want to see a real example about invest now implementation visit: https://demo.rialtodigital.com/
+
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/5ba334a6-b803-4bfe-8df9-18405a9693a6)
+
 
 If you want to check up the code following the next steps:
 
-1. Go to the WP Admin: https://demorialtodigitaluat.com/wp-admin/
+1. Go to the WP Admin: https://demo.rialtodigital.com/wp-admin
 2. Enter user/password: if you want the credentials, just send me a message via email to ADuarte@kopiustech.com
-3. Go to Pages section and Sample Page select the Edit with Elementor option.
-4. Select element </> and edit html and you can see the Styles, HTML and JS code on sidebar panel.
+3. Go to Pages section and select Edit with Elementor option on Landing Page.
+
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/bbe99faa-2d52-4874-b7d8-d0248aed7ea4)
+
+
+4. Select element </> HTML to edit html code and here you can see the Styles, HTML and JS code on sidebar panel.
 
 
 ![image](https://github.com/RialtoTrading/primary-trading-ui/assets/1919217/670a4af8-b360-456d-b086-68b155480f05)
