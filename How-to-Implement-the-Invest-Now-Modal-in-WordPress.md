@@ -23,6 +23,24 @@ The next images are illustrative for the process
 
 ![add-snippet](https://user-images.githubusercontent.com/87658379/222172277-b49a63af-51b4-4d99-9775-19c5150f924e.jpg)
 
+### Using Elementor Header & Footer Builder to add/edit Invest now Button
+
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/d261b1b7-eb73-49a6-8915-3785c56b5859)
+
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/4bda292c-2bc6-4777-b83c-fecf6a78e48e)
+
++ Invest Now properties Button
+
+- Link: empty
+- Text: INVEST NOW
+- Button ID: investBtn
+
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/a2339071-916d-45e6-ab1e-c21b77f6ce02)
+
+
++ Add Custom CSS
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/5709069c-082e-4574-9c73-45be5c23953a)
+
 ### Snippet
 
 ```html
@@ -82,7 +100,7 @@ html { overflow: scroll; overflow-x: hidden; }
     var page = document.getElementById("page");
     var iframe = document.getElementById("invest");
     var modal = document.getElementById("invest-modal");
-    var btn = document.getElementsByClassName("investBtn")[0];
+    var btn = document.getElementById("investBtn");
     var span = document.getElementsByClassName("close")[0];
     var confirmationMessage = "Are you sure you want to close the Invest Now popup?"
     
