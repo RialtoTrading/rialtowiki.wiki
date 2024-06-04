@@ -23,7 +23,9 @@ The next images are illustrative for the process
 
 ![add-snippet](https://user-images.githubusercontent.com/87658379/222172277-b49a63af-51b4-4d99-9775-19c5150f924e.jpg)
 
-### Using Elementor Header & Footer Builder to add/edit Invest now Button
+### Using Elementor Header & Footer Builder Plugin to add/edit Invest now Button
+
+![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/f462b928-2221-4ae0-9788-2ec7ed192ab3)
 
 ![imagen](https://github.com/RialtoTrading/rialtowiki/assets/1919217/d261b1b7-eb73-49a6-8915-3785c56b5859)
 
