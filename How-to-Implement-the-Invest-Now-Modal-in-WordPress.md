@@ -72,7 +72,7 @@ html { overflow: scroll; overflow-x: hidden; }
   <div class="invest-modal-content">
     <div class="close">&times;</div>
     <iframe scrolling="auto"  style="margin: 0 !important; padding: 0; border: none; overflow-x:hidden; overflow-y: auto;" id="invest" allow="camera;fullscreen;accelerometer;gyroscope;magnetometer" allowfullscreen  width="99%" height="93%"
-    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${investURL}${encodeURIComponent(window.location.href)}`
+    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.Nqspw5pvo4ryYWiujFmfUCFNEwo-x2F10bmzHOIlBLds9U4jkuDcWi1ufzJgND1nO9TvOjzrtBDdM36Qb0Rx4g/"+`${investURL}${encodeURIComponent(window.location.href)}`
     >
     </iframe>
   </div>
@@ -90,7 +90,7 @@ html { overflow: scroll; overflow-x: hidden; }
     var scrHeight = window.innerHeight;
     var scrWidth = window.innerWidth;
     var isMobile = scrWidth <= 767;
-    var investURL = "https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${encodeURIComponent(window.location.href)}`;
+    var investURL = "https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.Nqspw5pvo4ryYWiujFmfUCFNEwo-x2F10bmzHOIlBLds9U4jkuDcWi1ufzJgND1nO9TvOjzrtBDdM36Qb0Rx4g/"+`${encodeURIComponent(window.location.href)}`;
     
     if (isMobile) {
         window.location.href = investURL;
@@ -152,7 +152,7 @@ If you want to check up the code following the next steps:
 + The URI of the Invest now application into de code looks like this:
 
 ```js
-    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.myEu9tL8SiBiWGz0lsm-_dJZovFnpCvW9njgPM5vyGqN5i0ZplgxHi-5UNLV598WlbJBTpYE8KGMlGtbzrItiw/"+`${investURL}${encodeURIComponent(window.location.href)}`
+    src="https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.Nqspw5pvo4ryYWiujFmfUCFNEwo-x2F10bmzHOIlBLds9U4jkuDcWi1ufzJgND1nO9TvOjzrtBDdM36Qb0Rx4g/"+`${investURL}${encodeURIComponent(window.location.href)}`
 ```
 
 + The anatomy of the Invest Now application URL is as follows:  
@@ -162,7 +162,7 @@ If you want to check up the code following the next steps:
 ```
 
 ```
-https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/yJhbGciOiJIUz../https://demorialtodigitaluat.com/
+https://rialto-primary-trading-ui-service-stage01.services.rialtomarkets.io/#/auth-investnow/1/eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJPTkJPQVJESU5HIiwiYXV0aCI6IlJPTEVfT05CT0FSRElORyIsImV4cCI6MjAwMDAwMDAwMH0.Nqspw5pvo4ryYWiujFmfUCFNEwo-x2F10bmzHOIlBLds9U4jkuDcWi1ufzJgND1nO9TvOjzrtBDdM36Qb0Rx4g/https://demorialtodigitaluat.com/
 ```
 
 + `[host]`: here goes the primary UI server URL. This url is provided by the DevOps responsible for production deployments.
